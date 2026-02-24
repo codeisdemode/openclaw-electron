@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OpenClaw Desktop</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>OpenClaw Desktop</h1>
+        <p>Local Electron launcher for OpenClaw Gateway.</p>
+      </header>
+
+      <section class="card">
+        <h2>Gateway Settings</h2>
+        <label for="gatewayUrl">Gateway URL</label>
+        <input id="gatewayUrl" type="text" placeholder="http://127.0.0.1:18789" />
+
+        <label for="gatewayToken">Gateway Token</label>
+        <input id="gatewayToken" type="password" placeholder="Paste OPENCLAW_GATEWAY_TOKEN" />
+
+        <div class="toggleList">
+          <label class="toggleRow">
+            <input id="launchOnStartup" type="checkbox" />
+            <span>Launch app on system startup</span>
+          </label>
+          <label class="toggleRow">
+            <input id="minimizeToTray" type="checkbox" />
+            <span>Keep app in tray when window is closed</span>
+          </label>
+          <label class="toggleRow">
+            <input id="autoHealthCheck" type="checkbox" />
+            <span>Auto-check gateway health every 15 seconds</span>
+          </label>
+        </div>
+
+        <div class="buttonRow">
+          <button id="saveBtn" class="primary">Save</button>
+          <button id="healthBtn">Check Gateway</button>
+          <button id="copyBtn">Copy Dashboard URL</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Open Dashboard</h2>
+        <p id="dashboardUrl" class="mono"></p>
+        <div class="buttonRow">
+          <button id="openInternalBtn" class="primary">Open In App</button>
+          <button id="openExternalBtn">Open In Browser</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Gateway Monitor</h2>
+        <div class="healthRow">
+          <span id="healthBadge" class="healthBadge">Unknown</span>
+          <span id="healthMeta" class="healthMeta">No checks yet.</span>
+        </div>
+        <p id="statusText">Ready.</p>
+        <h3>Recent Checks</h3>
+        <ul id="healthLog" class="healthLog"></ul>
+      </section>
+
+      <section class="card note">
+        <h2>Pairing Note</h2>
+        <p>
+          If dashboard shows <code>pairing required</code>, open the browser with the token URL and
+          approve the pending device in your OpenClaw container.
+        </p>
+      </section>
+    </main>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>

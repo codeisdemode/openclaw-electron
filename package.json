@@ -1,0 +1,22 @@
+{
+  "name": "openclaw-desktop-launcher",
+  "version": "1.0.0",
+  "description": "Unofficial Electron launcher for the OpenClaw Control UI",
+  "main": "main.js",
+  "productName": "OpenClaw Desktop Launcher",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron ."
+  },
+  "keywords": [
+    "electron",
+    "openclaw",
+    "gateway",
+    "desktop"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^40.4.1"
+  }
+}

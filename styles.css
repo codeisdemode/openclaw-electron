@@ -1,0 +1,202 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background: linear-gradient(180deg, #f4f7fb 0%, #e9eef7 100%);
+  color: #0f172a;
+}
+
+.container {
+  width: min(920px, 94vw);
+  margin: 24px auto 40px;
+  display: grid;
+  gap: 16px;
+}
+
+.header {
+  padding: 4px 2px;
+}
+
+.header h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+.header p {
+  margin: 0;
+  color: #334155;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #dbe3f1;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #b5c3dc;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #2f6dff;
+  box-shadow: 0 0 0 3px rgba(47, 109, 255, 0.14);
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.toggleList {
+  margin-top: 14px;
+  display: grid;
+  gap: 8px;
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  font-weight: 500;
+}
+
+.toggleRow input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
+
+button {
+  border: 1px solid #b5c3dc;
+  background: #f8fbff;
+  color: #0f172a;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #eef4ff;
+}
+
+button.primary {
+  border-color: #2f6dff;
+  background: #2f6dff;
+  color: white;
+}
+
+button.primary:hover {
+  background: #2459d3;
+}
+
+.mono {
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 13px;
+  word-break: break-all;
+  background: #f8fafc;
+  border: 1px solid #dbe3f1;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+#statusText {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+
+.healthRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.healthBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 86px;
+  border-radius: 999px;
+  border: 1px solid #b5c3dc;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.healthBadge.ok {
+  background: #dcfce7;
+  border-color: #4ade80;
+  color: #166534;
+}
+
+.healthBadge.error {
+  background: #fee2e2;
+  border-color: #f87171;
+  color: #991b1b;
+}
+
+.healthMeta {
+  color: #475569;
+  font-size: 13px;
+}
+
+.healthLog {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 12px;
+  color: #0f172a;
+  max-height: 160px;
+  overflow: auto;
+}
+
+.healthLog li {
+  margin-bottom: 4px;
+}
+
+h3 {
+  margin: 16px 0 6px;
+  font-size: 14px;
+  color: #334155;
+}
+
+.note {
+  border-left: 5px solid #2f6dff;
+}
+
+code {
+  font-family: "Consolas", "Courier New", monospace;
+  background: #eff4ff;
+  border-radius: 4px;
+  padding: 2px 4px;
+}
